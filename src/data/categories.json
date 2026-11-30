@@ -1,0 +1,10 @@
+[
+  { "id":"fruit", "name":"Fruit Plants", "description":"Grafted and nursery-raised fruit saplings", "image":"photo-1472396961693-142e6e269027" },
+  { "id":"flowering", "name":"Flowering Plants", "description":"Flowers for homes and gardens", "image":"photo-1490750967868-88aa4486c946" },
+  { "id":"indoor", "name":"Indoor Plants", "description":"Easy plants for rooms and balconies", "image":"photo-1501004318641-b39e6451bec6" },
+  { "id":"outdoor", "name":"Outdoor Plants", "description":"Garden and landscape plants", "image":"photo-1416879595882-3373a0480b5b" },
+  { "id":"medicinal", "name":"Medicinal Plants", "description":"Common herbal and kitchen garden plants", "image":"photo-1416879595882-3373a0480b5b" },
+  { "id":"trees", "name":"Trees & Palms", "description":"Shade, avenue and palm plants", "image":"photo-1448375240586-882707db888b" },
+  { "id":"bonsai", "name":"Bonsai & Exotic", "description":"Compact and decorative plants", "image":"photo-1485955900006-10f4d324d411" },
+  { "id":"garden", "name":"Gardening Products", "description":"Pots, soil, manure and tools", "image":"photo-1416879595882-3373a0480b5b" }
+]
